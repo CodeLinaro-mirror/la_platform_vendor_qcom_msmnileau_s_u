@@ -550,9 +550,6 @@ PRODUCT_PROPERTY_OVERRIDES += media.stagefright.enable-player=true \
 PRODUCT_PROPERTY_OVERRIDES += ro.vendor.use_data_netmgrd=true \
                               persist.vendor.data.mode=concurrent
 
-# system props for time-services
-PRODUCT_PROPERTY_OVERRIDES += persist.timed.enable=true
-
 # system prop for opengles version
 #
 # 196608 is decimal for 0x30000 to report version 3
@@ -562,9 +559,6 @@ PRODUCT_PROPERTY_OVERRIDES += ro.opengles.version=196610
 
 # system property for maximum number of HFP client connections
 PRODUCT_PROPERTY_OVERRIDES += bt.max.hfpclient.connections=1
-
-# Simulate sdcard on /data/media
-PRODUCT_PROPERTY_OVERRIDES += persist.fuse_sdcard=true
 
 # System prop for Bluetooth SOC type
 PRODUCT_PROPERTY_OVERRIDES += vendor.qcom.bluetooth.soc=rome
