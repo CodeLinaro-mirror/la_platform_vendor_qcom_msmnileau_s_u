@@ -369,8 +369,6 @@ endif #TARGET_ENABLE_QC_AV_ENHANCEMENTS
 
 #PRODUCT_COPY_FILES += hardware/qcom/media/conf_files/msmnile/system_properties.xml:$(TARGET_COPY_OUT_VENDOR)/etc/system_properties.xml
 
-PRODUCT_COPY_FILES += hardware/interfaces/security/keymint/aidl/default/android.hardware.hardware_keystore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.hardware_keystore.xml
-
 #Hibernation Script
 PRODUCT_COPY_FILES += device/qcom/msmnile_au_s_u/hiber.sh:$(TARGET_COPY_OUT_VENDOR)/bin/hiber.sh
 PRODUCT_COPY_FILES += device/qcom/msmnile_au_s_u/hiber_restore.sh:$(TARGET_COPY_OUT_VENDOR)/bin/hiber_restore.sh
@@ -552,9 +550,6 @@ PRODUCT_PROPERTY_OVERRIDES += media.stagefright.enable-player=true \
 PRODUCT_PROPERTY_OVERRIDES += ro.vendor.use_data_netmgrd=true \
                               persist.vendor.data.mode=concurrent
 
-# system props for time-services
-PRODUCT_PROPERTY_OVERRIDES += persist.timed.enable=true
-
 # system prop for opengles version
 #
 # 196608 is decimal for 0x30000 to report version 3
@@ -564,9 +559,6 @@ PRODUCT_PROPERTY_OVERRIDES += ro.opengles.version=196610
 
 # system property for maximum number of HFP client connections
 PRODUCT_PROPERTY_OVERRIDES += bt.max.hfpclient.connections=1
-
-# Simulate sdcard on /data/media
-PRODUCT_PROPERTY_OVERRIDES += persist.fuse_sdcard=true
 
 # System prop for Bluetooth SOC type
 PRODUCT_PROPERTY_OVERRIDES += vendor.qcom.bluetooth.soc=rome
